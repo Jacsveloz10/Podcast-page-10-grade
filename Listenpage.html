@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Listen</title>
+  <link rel="stylesheet" href="3rdpageStyle.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="profile">
+      <div class="avatar">🙂</div>
+      <div>
+        <strong>Name</strong>
+        <p>email@example.com</p>
+      </div>
+    </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a class="active" href="#">Listen</a>
+    </nav>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+
+      <div class="logo">Games4Health</div>
+
+      <div class="top-actions">
+        <input type="text" placeholder="Search">
+        <button class="filter">Filter</button>
+        <a href="Account.html">Sign in</a>
+        <a href="Account.html"><button class="signup">Sign up</button></a>
+      </div>
+
+    </header>
+
+    <section class="content">
+
+      <h1>Listen</h1>
+
+      <div class="tabs">
+        <span class="active">All</span>
+        <span>Open</span>
+        <span>Pending Approval</span>
+        <span>Expired</span>
+      </div>
+
+      <!-- EPISODE 1 -->
+      <div class="episode">
+
+        <div class="icon">🎮</div>
+
+        <div class="episode-content">
+
+          <div class="episode-title">
+            Episode #1 <span class="badge">Open</span>
+          </div>
+
+          <div class="player">
+            <button id="playBtn">▶</button>
+
+            <!-- AQUÍ va el audio real -->
+            <audio id="audio1" src="audio.mp3"></audio>
+              <!-- luego pegamos aquí tu podcast -->
+            </audio>
+
+            <input type="range" value="0">
+          </div>
+
+        </div>
+
+        <div class="episode-actions">
+          <a href="Listen.html"><button class="info">More Info</button></a>
+        </div>
+
+      </div>
+
+      <!-- EPISODE 2 -->
+      <div class="episode">
+        <div class="icon">❤️</div>
+
+        <div class="episode-content">
+          <div class="episode-title">
+            Episode #2 <span class="badge">Open</span>
+          </div>
+
+          <div class="player">
+            <button>▶</button>
+            <input type="range">
+          </div>
+        </div>
+
+        <div class="episode-actions">
+          <button class="info">More Info</button>
+        </div>
+      </div>
+
+      <!-- EPISODE 3 -->
+      <div class="episode">
+        <div class="icon">🎧</div>
+
+        <div class="episode-content">
+          <div class="episode-title">
+            Episode #3 <span class="badge">Open</span>
+          </div>
+
+          <div class="player">
+            <button>▶</button>
+            <input type="range">
+          </div>
+        </div>
+
+        <div class="episode-actions">
+          <button class="info">More Info</button>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
